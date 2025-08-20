@@ -1,23 +1,17 @@
-# Sudoku-Solver
+# Sudoku
 
-A **high-performance Sudoku solver** written in **C++**, based on **Donald Knuth’s Algorithm X** and the **Dancing Links (DLX)** technique.  
-This solver efficiently transforms Sudoku into an **exact cover problem**, achieving fast and systematic solutions through sparse matrix representations.
+Sudoku solver written using Donald Knuth's AlgorithmX with dancing links, see [paper](https://arxiv.org/pdf/cs/0011047.pdf).
+Capable of sub 1ms solutions.
 
----
+### Planned improvements
 
-##  Features
--  **Algorithm X with DLX** implementation for efficient constraint satisfaction  
--  **Sudoku → Exact Cover transformation** for systematic solving  
--  **Circular doubly-linked list (Dancing Links)** for rapid cover/uncover operations  
--  **Recursive backtracking** optimized with DLX structure  
-- ⏱ **Sub-10 second solve times** on standard 9×9 Sudoku puzzles  
--  **Modular and testable architecture** for easy extension  
+* Add GUI, possibly through WIN32 API
 
----
+### Acknowledgements
 
-##  Tech Stack
-- **Language:** C++ (C++17)  
-- **Algorithms:** Algorithm X, Dancing Links (DLX)  
-- **Data Structures:** Circular doubly-linked lists, sparse matrix  
+* [Dancing links paper](https://garethrees.org/2007/06/10/zendoku-generation/) by Zendoku
 
----
+* Donald Knuth for the original paper on AlgorithmX
+
+* Robert Hanson for an [ASCII representation of the exact cover matrix](https://www.stolaf.edu/people/hansonr/sudoku/exactcovermatrix.htm)
+
